@@ -1,2 +1,4 @@
 Hej!
 This is my First workshop in software programme.
+
+To learn more about the git commands this project is so useful.
