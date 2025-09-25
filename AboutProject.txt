@@ -2,3 +2,5 @@ Hej!
 This is my First workshop in software programme.
 
 To learn more about the git commands this project is so useful.
+
+Created a new branch and switch to that.The new branch name is "feature-branch"
